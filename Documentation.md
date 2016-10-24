@@ -1,5 +1,5 @@
 # Target audience
- AI Admins who need to analyze applications which uses ColdFusion
+  AI Admins who need to analyze applications which uses ColdFusion
 
 
 # Description
@@ -16,8 +16,9 @@ This profile:
 
 # CAST AIP release
 	
-Supported
-7.3.x	(coche)
+CAST AIP Version | Supported
+:-- | :--: 
+7.3.X | x
 
 ## Quality Rules	
 
