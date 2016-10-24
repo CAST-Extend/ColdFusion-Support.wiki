@@ -120,13 +120,13 @@ ColdFusion Function to ColdFusion Query
 2351388	ColdFusion: Naming convention on Form
 
 
-XXX	61006: Documentation - Style Conformity
+###	61006: Documentation - Style Conformity
 2351420	ColdFusion: Avoid code lines longer than 80 characters in Functions
 2351422	ColdFusion: Avoid code lines longer than 80 characters in Scripts
 2351424	ColdFusion: Avoid code lines longer than 80 characters in Templates
 
 
-XXX	61028: Documentation - Volume of Comments
+###	61028: Documentation - Volume of Comments
 2351440	ColdFusion: Avoid undocumented Functions
 2351442	ColdFusion: Avoid Functions with a low comment/code ratio
 2351444	ColdFusion: Avoid undocumented Scripts
@@ -135,19 +135,19 @@ XXX	61028: Documentation - Volume of Comments
 2351450	ColdFusion: Avoid Templates with a low comment/code ratio
 
 
-XXX	66068: Efficiency - Expensive Calls in Loops
+###	66068: Efficiency - Expensive Calls in Loops
 2351460	ColdFusion: Avoid using SQL queries inside a loop
 2351462	ColdFusion: Avoid instanciation in loop
 
 
-XXX	61018: Efficiency - Memory, Network and Disk Space Management
+###	61018: Efficiency - Memory, Network and Disk Space Management
 2351480	ColdFusion: Always Use Application.cfm and OnRequestEnd.cfm
 2351482	ColdFusion: Avoid using cffile for file access
 2351484	ColdFusion: Avoid using cfdump without IsDebugMode
 2351486	ColdFusion: Avoid using inline-IF (IIF)
 
 
-XXX	61019: Efficiency - SQL and Data Handling Performance
+###	61019: Efficiency - SQL and Data Handling Performance
 2351540	ColdFusion: Avoid Queries with COUNT(*) statement
 2351542	ColdFusion: Avoid Queries using JOINS  on more than 4 Tables
 2351544	ColdFusion: Avoid Queries using GROUP BY
@@ -158,32 +158,35 @@ XXX	61019: Efficiency - SQL and Data Handling Performance
 2351554	ColdFusion: Avoid  Queries using NOT IN
 
 
-XXX	61024: Programming Practices - Structuredness
+###	61024: Programming Practices - Structuredness
 2351720	ColdFusion: Avoid Break in loops
 
 
-XXX	66069: Programming Practices - Unexpected Behavior
+###	66069: Programming Practices - Unexpected Behavior
 2351760	ColdFusion: Avoid missing cfdefaultcase in cfswitch construct
 
 
-XXX	61022: Volume - Number of Components
+###	61022: Volume - Number of Components
 2351860	ColdFusion: Avoid Templates with more than X Functions
 2351862	ColdFusion: Avoid Templates with more than X Scripts
 
 
-XXX	61023: Volume - Number of LOC
+###	61023: Volume - Number of LOC
 2351880	ColdFusion: Avoid Functions with more then XX Lines of Code
 2351882	ColdFusion: Avoid Scripts with more then XX Lines of Code
 2351884	ColdFusion: Avoid Templates with more then XX Lines of Code
-7. Known Limitations
+
+
+# Known Limitations
 
 <<TO ADD>>
-8. Analysis strategy
+
+# Analysis strategy
 
 ColdFusion Analysis Configurations
 
 
-9. Extension versioning
+# Extension versioning
 
 
 Version
