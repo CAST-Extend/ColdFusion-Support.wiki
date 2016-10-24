@@ -27,11 +27,11 @@ Supported
 
 *     TSQL (missing)
 
-SGBD | test | test
+SGBD | Available 
 :-- | :--: | --:
-test | test  | test
-test| test | test
-test| test  | test
+CSS | test  
+ORA| (missing)
+TSQL| (missing)
 
 #  Prerequisites
 	An installation of any compatible release of CAST AIP (see table above)
