@@ -84,97 +84,97 @@ ColdFusion Function to ColdFusion Query
 ##  Quality Rules
 
 ###	61013: Architecture - Object-level Dependencies
-2351120	ColdFusion: Avoid Functions with a high Fan-out
-2351122	ColdFusion: Avoid Functions with a high Fan-in
-2351124	ColdFusion: Avoid Scripts with a high Fan-out
-2351126	ColdFusion: Avoid Scripts with a high Fan-in
-2351128	ColdFusion: Avoid Templates with a high Fan-out
-2351130	ColdFusion: Avoid Templates with a high Fan-in
+* 2351120	ColdFusion: Avoid Functions with a high Fan-out
+* 2351122	ColdFusion: Avoid Functions with a high Fan-in
+* 2351124	ColdFusion: Avoid Scripts with a high Fan-out
+* 2351126	ColdFusion: Avoid Scripts with a high Fan-in
+* 2351128	ColdFusion: Avoid Templates with a high Fan-out
+* 2351130	ColdFusion: Avoid Templates with a high Fan-in
 
 
 ###	66009: Architecture - Reuse
-2351160	ColdFusion: Avoid too many copy pasted artifacts
+* 2351160	ColdFusion: Avoid too many copy pasted artifacts
 
 
 ###	61009: Complexity - Algorithmic and Control Structure Complexity
-2351180	ColdFusion: Avoid Functions with high Cyclomatic Complexity
-2351182	ColdFusion: Avoid Scripts with high Cyclomatic Complexity
-2351184	ColdFusion: Avoid Templates with high Cyclomatic Complexity
+* 2351180	ColdFusion: Avoid Functions with high Cyclomatic Complexity
+* 2351182	ColdFusion: Avoid Scripts with high Cyclomatic Complexity
+* 2351184	ColdFusion: Avoid Templates with high Cyclomatic Complexity
 
 
 ###	61011: Complexity - SQL Queries
-2351280	ColdFusion: Avoid  Queries with a Complex SELECT Clause
+* 2351280	ColdFusion: Avoid  Queries with a Complex SELECT Clause
 
 
 ###	61027: Dead code (static)
-2351320	ColdFusion: Avoid unreferenced Scripts
-2351322	ColdFusion: Avoid unreferenced Functions
-2351324	ColdFusion: Avoid unreferenced Templates
+* 2351320	ColdFusion: Avoid unreferenced Scripts
+* 2351322	ColdFusion: Avoid unreferenced Functions
+* 2351324	ColdFusion: Avoid unreferenced Templates
 
 
 ###	61017: Documentation - Naming Convention Conformity
-2351380	ColdFusion: Naming convention on Script
-2351382	ColdFusion: Naming convention on Function
-2351384	ColdFusion: Naming convention on Query
-2351386	ColdFusion: Naming convention on Template
-2351388	ColdFusion: Naming convention on Form
+* 2351380	ColdFusion: Naming convention on Script
+* 2351382	ColdFusion: Naming convention on Function
+* 2351384	ColdFusion: Naming convention on Query
+* 2351386	ColdFusion: Naming convention on Template
+* 2351388	ColdFusion: Naming convention on Form
 
 
 ###	61006: Documentation - Style Conformity
-2351420	ColdFusion: Avoid code lines longer than 80 characters in Functions
-2351422	ColdFusion: Avoid code lines longer than 80 characters in Scripts
-2351424	ColdFusion: Avoid code lines longer than 80 characters in Templates
+* 2351420	ColdFusion: Avoid code lines longer than 80 characters in Functions
+* 2351422	ColdFusion: Avoid code lines longer than 80 characters in Scripts
+* 2351424	ColdFusion: Avoid code lines longer than 80 characters in Templates
 
 
 ###	61028: Documentation - Volume of Comments
-2351440	ColdFusion: Avoid undocumented Functions
-2351442	ColdFusion: Avoid Functions with a low comment/code ratio
-2351444	ColdFusion: Avoid undocumented Scripts
-2351446	ColdFusion: Avoid Scripts with a low comment/code ratio
-2351448	ColdFusion: Avoid undocumented Templates
-2351450	ColdFusion: Avoid Templates with a low comment/code ratio
+* 2351440	ColdFusion: Avoid undocumented Functions
+* 2351442	ColdFusion: Avoid Functions with a low comment/code ratio
+* 2351444	ColdFusion: Avoid undocumented Scripts
+* 2351446	ColdFusion: Avoid Scripts with a low comment/code ratio
+* 2351448	ColdFusion: Avoid undocumented Templates
+* 2351450	ColdFusion: Avoid Templates with a low comment/code ratio
 
 
 ###	66068: Efficiency - Expensive Calls in Loops
-2351460	ColdFusion: Avoid using SQL queries inside a loop
-2351462	ColdFusion: Avoid instanciation in loop
+* 2351460	ColdFusion: Avoid using SQL queries inside a loop
+* 2351462	ColdFusion: Avoid instanciation in loop
 
 
 ###	61018: Efficiency - Memory, Network and Disk Space Management
-2351480	ColdFusion: Always Use Application.cfm and OnRequestEnd.cfm
-2351482	ColdFusion: Avoid using cffile for file access
-2351484	ColdFusion: Avoid using cfdump without IsDebugMode
-2351486	ColdFusion: Avoid using inline-IF (IIF)
+* 2351480	ColdFusion: Always Use Application.cfm and OnRequestEnd.cfm
+* 2351482	ColdFusion: Avoid using cffile for file access
+* 2351484	ColdFusion: Avoid using cfdump without IsDebugMode
+* 2351486	ColdFusion: Avoid using inline-IF (IIF)
 
 
 ###	61019: Efficiency - SQL and Data Handling Performance
-2351540	ColdFusion: Avoid Queries with COUNT(*) statement
-2351542	ColdFusion: Avoid Queries using JOINS  on more than 4 Tables
-2351544	ColdFusion: Avoid Queries using GROUP BY
-2351546	ColdFusion: Avoid Queries with SELECT * statement
-2351548	ColdFusion: Avoid Queries with Subqueries
-2351550	ColdFusion: Avoid Queries using NOT EXISTS
-2351552	ColdFusion: Prefer UNION ALL to UNION
-2351554	ColdFusion: Avoid  Queries using NOT IN
+* 2351540	ColdFusion: Avoid Queries with COUNT(*) statement
+* 2351542	ColdFusion: Avoid Queries using JOINS  on more than 4 Tables
+* 2351544	ColdFusion: Avoid Queries using GROUP BY
+* 2351546	ColdFusion: Avoid Queries with SELECT * statement
+* 2351548	ColdFusion: Avoid Queries with Subqueries
+* 2351550	ColdFusion: Avoid Queries using NOT EXISTS
+* 2351552	ColdFusion: Prefer UNION ALL to UNION
+* 2351554	ColdFusion: Avoid  Queries using NOT IN
 
 
 ###	61024: Programming Practices - Structuredness
-2351720	ColdFusion: Avoid Break in loops
+* 2351720	ColdFusion: Avoid Break in loops
 
 
 ###	66069: Programming Practices - Unexpected Behavior
-2351760	ColdFusion: Avoid missing cfdefaultcase in cfswitch construct
+* 2351760	ColdFusion: Avoid missing cfdefaultcase in cfswitch construct
 
 
 ###	61022: Volume - Number of Components
-2351860	ColdFusion: Avoid Templates with more than X Functions
-2351862	ColdFusion: Avoid Templates with more than X Scripts
+* 2351860	ColdFusion: Avoid Templates with more than X Functions
+* 2351862	ColdFusion: Avoid Templates with more than X Scripts
 
 
 ###	61023: Volume - Number of LOC
-2351880	ColdFusion: Avoid Functions with more then XX Lines of Code
-2351882	ColdFusion: Avoid Scripts with more then XX Lines of Code
-2351884	ColdFusion: Avoid Templates with more then XX Lines of Code
+* 2351880	ColdFusion: Avoid Functions with more then XX Lines of Code
+* 2351882	ColdFusion: Avoid Scripts with more then XX Lines of Code
+* 2351884	ColdFusion: Avoid Templates with more then XX Lines of Code
 
 
 # Known Limitations
