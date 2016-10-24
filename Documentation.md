@@ -21,15 +21,9 @@ Supported
 
 ## Quality Rules	
 
-*     CSS
-
-*     ORA (missing)
-
-*     TSQL (missing)
-
 SGBD | Available 
-:-- | :--: | --:
-CSS | test  
+:-- | :--: 
+CSS | x
 ORA| (missing)
 TSQL| (missing)
 
@@ -50,19 +44,19 @@ No specific steps involved in handling ColdFusion files for analysis.
 Once the analysis/snapshot generation has completed, you can view the results in the normal manner. The following objects, links will be displayed in CAST Enlighten - the list of Quality rules is also provide if applicable
 
 ## Objects
-Icon	Description
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:11.png] 	ColdFusion Component
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:59.png] 	ColdFusion Form
+Icon|	Description
+:-- | :--: 
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:11.png] 	|ColdFusion Component
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:59.png] 	|ColdFusion Form
 [SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	
-
-ColdFusion Function
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:46:25.png] 	ColdFusion IF statement
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	ColdFusion Query
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:46:52.png] 	ColdFusion Script
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	ColdFusion Stored Procedure
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:44:46.png] 	ColdFusion Template
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:15.png] 	ColdFusion Transaction
-[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	JFunction
+|ColdFusion Function
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:46:25.png] 	|ColdFusion IF statement
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	|ColdFusion Query
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:46:52.png] 	|ColdFusion Script
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	|ColdFusion Stored Procedure
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:44:46.png] 	|ColdFusion Template
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:15.png] 	|ColdFusion Transaction
+[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:45:42.png] 	|JFunction
 
 	ColdFusion Execute
 
