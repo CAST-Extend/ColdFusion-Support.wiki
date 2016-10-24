@@ -29,7 +29,8 @@ ORA| (missing)
 TSQL| (missing)
 
 #  Prerequisites
-	An installation of any compatible release of CAST AIP (see table above)
+
+An installation of any compatible release of CAST AIP (see table above)
 
 # Installation instructions
 
