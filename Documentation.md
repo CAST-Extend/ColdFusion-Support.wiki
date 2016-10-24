@@ -11,10 +11,6 @@ This extension provides support (object, links and technical size and quality ru
 The basic idea is that Cast should be able to analyze a ColdFusion application, and provide a framework to deliver maintainability and quality indexes.
 
 # CAST AIP compatibility
-
-This profile:
-
-# CAST AIP release
 	
 CAST AIP Version | Supported
 :-- | :--: 
