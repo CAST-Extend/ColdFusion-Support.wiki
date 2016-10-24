@@ -19,16 +19,16 @@ This profile:
 Supported
 7.3.x	(coche)
 
-Quality Rules	
+## Quality Rules	
 
-    CSS
+*     CSS
 
-    ORA (missing)
+*     ORA (missing)
 
-    TSQL (missing)
+*     TSQL (missing)
 
 #  Prerequisites
-(coche)	An installation of any compatible release of CAST AIP (see table above)
+	An installation of any compatible release of CAST AIP (see table above)
 
 # Installation instructions
 
