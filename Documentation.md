@@ -66,14 +66,12 @@ Icon|	Description
 
 
 ## Links
-Source	Link type	Target	Example
-ColdFusion Function	BelongsTo Link	
-	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:45:56.png]
-ColdFusion IF statement	BelongsTo Link	
-	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:47:34.png]
 
-	
-	
+Source |	Link type|	Target|	Example|
+ColdFusion Function|	BelongsTo| Link|	
+	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:45:56.png]
+ColdFusion |IF statement|	BelongsTo| Link|	
+	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:47:34.png]
 	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:49:16.png]
 ColdFusion Template to ColdFusion Function	
 	
