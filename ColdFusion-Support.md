@@ -1,17 +1,24 @@
-Target audience: AI Admins who need to analyze applications which uses ColdFusion
-1. Description
+# Target audience
+ AI Admins who need to analyze applications which uses ColdFusion
+
+
+# Description
 
 This extension provides support (object, links and technical size and quality rules) for analyzing ColdFusion application
-1.1 In what situation should you install this plug-in?
+
+## In what situation should you install this plug-in?
 
 The basic idea is that Cast should be able to analyze a ColdFusion application, and provide a framework to deliver maintainability and quality indexes.
-2. CAST AIP compatibility
+
+# CAST AIP compatibility
 
 This profile:
-CAST AIP release
+
+# CAST AIP release
 	
 Supported
 7.3.x	(coche)
+
 Quality Rules	
 
     CSS
@@ -20,18 +27,23 @@ Quality Rules
 
     TSQL (missing)
 
-3. Prerequisites
+#  Prerequisites
 (coche)	An installation of any compatible release of CAST AIP (see table above)
-4. Installation instructions
+
+# Installation instructions
 
 Please refer to the CAST Standard documentation for installation instructions for AIP Extensions - use the Extension Downloader for that purpose
-5. Packaging, delivering and analyzing your source code
+
+# Packaging, delivering and analyzing your source code
 
 No specific steps involved in handling ColdFusion files for analysis.
-6. What results can you expect?
+
+
+# What results can you expect?
 
 Once the analysis/snapshot generation has completed, you can view the results in the normal manner. The following objects, links will be displayed in CAST Enlighten - the list of Quality rules is also provide if applicable
-6.1 Objects
+
+## Objects
 Icon	Description
 [SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:11.png] 	ColdFusion Component
 [SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-12 17:37:59.png] 	ColdFusion Form
@@ -53,7 +65,7 @@ ColdFusion Function
 	ColdFusion Fuse Action
 
 
-6.2 Links
+## Links
 Source	Link type	Target	Example
 ColdFusion Function	BelongsTo Link	
 	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:45:56.png]
@@ -69,8 +81,9 @@ ColdFusion Template to ColdFusion Function
 ColdFusion Function to ColdFusion Query	
 	
 	[SDL - Global Solution Delivery Portal > ColdFusion Extension description > image2015-10-14 17:53:27.png]
-6.3 Quality Rules
-XXX	61013: Architecture - Object-level Dependencies
+##  Quality Rules
+
+###	61013: Architecture - Object-level Dependencies
 2351120	ColdFusion: Avoid Functions with a high Fan-out
 2351122	ColdFusion: Avoid Functions with a high Fan-in
 2351124	ColdFusion: Avoid Scripts with a high Fan-out
@@ -79,27 +92,27 @@ XXX	61013: Architecture - Object-level Dependencies
 2351130	ColdFusion: Avoid Templates with a high Fan-in
 
 
-XXX	66009: Architecture - Reuse
+###	66009: Architecture - Reuse
 2351160	ColdFusion: Avoid too many copy pasted artifacts
 
 
-XXX	61009: Complexity - Algorithmic and Control Structure Complexity
+###	61009: Complexity - Algorithmic and Control Structure Complexity
 2351180	ColdFusion: Avoid Functions with high Cyclomatic Complexity
 2351182	ColdFusion: Avoid Scripts with high Cyclomatic Complexity
 2351184	ColdFusion: Avoid Templates with high Cyclomatic Complexity
 
 
-XXX	61011: Complexity - SQL Queries
+###	61011: Complexity - SQL Queries
 2351280	ColdFusion: Avoid  Queries with a Complex SELECT Clause
 
 
-XXX	61027: Dead code (static)
+###	61027: Dead code (static)
 2351320	ColdFusion: Avoid unreferenced Scripts
 2351322	ColdFusion: Avoid unreferenced Functions
 2351324	ColdFusion: Avoid unreferenced Templates
 
 
-XXX	61017: Documentation - Naming Convention Conformity
+###	61017: Documentation - Naming Convention Conformity
 2351380	ColdFusion: Naming convention on Script
 2351382	ColdFusion: Naming convention on Function
 2351384	ColdFusion: Naming convention on Query
